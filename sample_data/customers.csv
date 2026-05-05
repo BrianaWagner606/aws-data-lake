@@ -1,0 +1,21 @@
+customer_id,name,email,signup_date,customer_segment,monthly_spend,num_products,is_active
+C001,Alice Johnson,alice.johnson@example.com,2023-01-15,PREMIUM,249.99,3,true
+C002,Bob Smith,bob.smith@example.com,2022-06-01,STANDARD,49.99,1,true
+C003,Carol White,carol.white@example.com,2021-03-20,ENTERPRISE,999.99,8,true
+C004,David Brown,david.brown@example.com,2023-08-10,STANDARD,49.99,1,false
+C005,Eve Davis,eve.davis@example.com,2022-11-05,PREMIUM,199.99,2,true
+C006,Frank Miller,frank.miller@example.com,2020-05-15,ENTERPRISE,1499.99,12,true
+C007,Grace Wilson,grace.wilson@example.com,2024-01-01,STANDARD,29.99,1,true
+C008,Henry Moore,henry.moore@example.com,2023-04-22,PREMIUM,299.99,4,false
+C009,Iris Taylor,iris.taylor@example.com,2021-09-30,STANDARD,49.99,1,true
+C010,Jack Anderson,jack.anderson@example.com,2022-02-14,ENTERPRISE,2499.99,20,true
+C011,Karen Thomas,karen.thomas@example.com,2024-03-07,STANDARD,49.99,1,true
+C012,Leo Jackson,leo.jackson@example.com,2023-06-18,PREMIUM,149.99,2,true
+C013,Mia Harris,mia.harris@example.com,2020-12-01,ENTERPRISE,799.99,6,false
+C014,Noah Martin,noah.martin@example.com,2022-09-09,STANDARD,49.99,1,true
+C015,Olivia Garcia,olivia.garcia@example.com,2024-02-20,PREMIUM,199.99,2,true
+C016,Paul Martinez,paul.martinez@example.com,2021-07-04,STANDARD,29.99,1,true
+C017,Quinn Robinson,quinn.robinson@example.com,2023-11-11,ENTERPRISE,599.99,5,true
+C018,Rachel Clark,rachel.clark@example.com,2022-04-25,PREMIUM,249.99,3,true
+C019,Sam Lewis,sam.lewis@example.com,2024-04-01,STANDARD,49.99,1,true
+C020,Tina Lee,tina.lee@example.com,2021-01-30,PREMIUM,399.99,5,true
